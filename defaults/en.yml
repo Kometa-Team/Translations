@@ -1007,6 +1007,7 @@ key_names:
   most_transcoded: Most Transcoded
   completed: completed
   top_250_animation: Top 250 Animation
+  proper_viewing_order: Proper Viewing Order
 collections:
   bafta_best:
     name: BAFTA Best Films
